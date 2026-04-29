@@ -1,0 +1,51 @@
+{
+  "adaptive_universe": false,
+  "adaptive_universe_file": "./assets/bootstrap_universe_us_liquid_expanded.txt",
+  "adaptive_universe_target_size": 5,
+  "buyish_confidence_relief_expected_return_threshold": 0.005,
+  "buyish_confidence_relief_min_net_edge": 0.002,
+  "buyish_confidence_relief_probability_threshold": 0.25,
+  "buyish_confidence_relief_threshold": 0.12,
+  "buyish_confidence_relief_weight_cap": 0.03,
+  "enable_buyish_confidence_relief": true,
+  "enable_hold_pilot_positions": false,
+  "enable_native_long_quality_tier_veto": false,
+  "enable_native_long_quality_veto": false,
+  "enable_selective_hold_upgrade": true,
+  "enable_selective_source_long_promotion": true,
+  "enable_single_name_short_probe": false,
+  "flat_context_probe_target_weight_floor": 0.03,
+  "graph_mode": "minimal",
+  "max_position_weight": 0.12,
+  "max_positions": 5,
+  "max_short_positions": 1,
+  "max_short_probe_weight": 0.02,
+  "min_confidence": 0.6,
+  "min_rebalance_weight_delta": 0.01,
+  "name": "low_freq_commercial_core5_v1",
+  "notes": "Commercial low-frequency product profile. Conservative core-5 equity sleeve, no short probe, capped gross exposure, manual approval required before any real order submission.",
+  "promotion_metadata": {
+    "derived_from": "pm_context_v8_probe_promotion_exit_champion",
+    "product_constraints": [
+      "manual_approval_required",
+      "small_capital_go_live_only",
+      "no_autonomous_hft",
+      "conservative_long_exposure_cap"
+    ]
+  },
+  "selected_analysts": [
+    "market",
+    "news",
+    "fundamentals"
+  ],
+  "selective_hold_upgrade_target_weight": 0.03,
+  "selective_source_long_promotion_target_weight": 0.03,
+  "short_probe_confidence_floor": 0.65,
+  "short_probe_expected_return_threshold": 0.03,
+  "short_probe_min_net_edge": 0.006,
+  "short_probe_probability_threshold": 0.8,
+  "source": "commercial_product_baseline",
+  "strong_flat_context_probe_target_weight_floor": 0.03,
+  "total_long_exposure": 0.6,
+  "total_short_exposure": 0.0
+}

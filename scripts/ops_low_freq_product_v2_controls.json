@@ -1,0 +1,40 @@
+{
+  "capital_limit": {
+    "approved": true,
+    "approved_at_utc": "2026-04-10T15:30:00Z",
+    "approved_by": "operator_directive_via_codex",
+    "max_live_capital_usd": 10000,
+    "notes": "Bootstrap with a USD 10k live capital cap until later operator review raises the limit."
+  },
+  "kill_switch": {
+    "max_test_age_days": 30,
+    "required": true,
+    "test_artifact_path": "./results/automation_logs/low_freq_product_v2_kill_switch_test.json"
+  },
+  "manual_approval": {
+    "approval_queue_path": "./live_runs/low_freq_product_v2_daily/approval/queue.json",
+    "approval_scripts": [
+      "./scripts/live_approval_approve.sh",
+      "./scripts/live_approval_reject.sh",
+      "./scripts/live_smoke_sync_approval.sh"
+    ],
+    "enabled": true,
+    "mode": "manual_queue",
+    "notes": "All real-order submission remains manually approval-gated."
+  },
+  "operator_directive": "operator_directive_via_codex",
+  "product_name": "low_freq_commercial_core5_v2",
+  "risk_limits": {
+    "approved": true,
+    "max_daily_turnover_ratio": 0.2,
+    "max_gross_exposure": 0.45,
+    "max_portfolio_beta": 0.55,
+    "max_position_weight": 0.1,
+    "max_positions": 5,
+    "notes": "Stricter v2 limits after bear-regime false-breakout clustering in the v1 watchlist.",
+    "reviewed_at_utc": "2026-04-10T15:30:00Z",
+    "reviewed_by": "operator_directive_via_codex",
+    "total_long_exposure": 0.45,
+    "total_short_exposure": 0.0
+  }
+}

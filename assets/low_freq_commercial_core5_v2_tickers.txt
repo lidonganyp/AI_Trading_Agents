@@ -1,0 +1,7 @@
+# Low-frequency commercial product v2 core universe
+# Diversified large-cap mix to reduce the v1 tech-cluster concentration.
+AMD
+AAPL
+JPM
+LLY
+XOM

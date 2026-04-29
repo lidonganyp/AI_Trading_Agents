@@ -1,0 +1,51 @@
+# US large-cap / high-liquidity bootstrap universe
+# Technology / Internet
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+AVGO
+AMD
+NFLX
+ORCL
+CRM
+ADBE
+NOW
+INTU
+
+# Semiconductors / Hardware
+QCOM
+TXN
+AMAT
+MU
+LRCX
+
+# Financials / Payments
+JPM
+BAC
+GS
+BLK
+V
+MA
+
+# Consumer / Retail
+COST
+WMT
+HD
+MCD
+DIS
+KO
+
+# Healthcare / Pharma
+LLY
+UNH
+JNJ
+MRK
+ABBV
+
+# Energy / Industrials
+XOM
+CVX
+CAT

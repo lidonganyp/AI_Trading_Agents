@@ -1,0 +1,47 @@
+[
+  {
+    "name": "pm_context_adaptive_concentrated",
+    "selected_analysts": ["market", "news", "fundamentals"],
+    "graph_mode": "minimal",
+    "max_positions": 4,
+    "max_position_weight": 0.12,
+    "total_long_exposure": 0.65,
+    "min_confidence": 0.62,
+    "min_rebalance_weight_delta": 0.01,
+    "adaptive_universe": true,
+    "adaptive_universe_target_size": 6,
+    "adaptive_universe_file": "./assets/bootstrap_universe_us_liquid_expanded.txt",
+    "notes": "Concentrated PM-context candidate that keeps external-candidate quality high.",
+    "source": "pm_context_catalog"
+  },
+  {
+    "name": "pm_context_adaptive_balanced",
+    "selected_analysts": ["market", "news", "fundamentals"],
+    "graph_mode": "minimal",
+    "max_positions": 6,
+    "max_position_weight": 0.15,
+    "total_long_exposure": 0.75,
+    "min_confidence": 0.6,
+    "min_rebalance_weight_delta": 0.01,
+    "adaptive_universe": true,
+    "adaptive_universe_target_size": 6,
+    "adaptive_universe_file": "./assets/bootstrap_universe_us_liquid_expanded.txt",
+    "notes": "Balanced PM-context candidate matching the current best baseline.",
+    "source": "pm_context_catalog"
+  },
+  {
+    "name": "pm_context_adaptive_broader",
+    "selected_analysts": ["market", "news", "fundamentals"],
+    "graph_mode": "minimal",
+    "max_positions": 8,
+    "max_position_weight": 0.12,
+    "total_long_exposure": 0.8,
+    "min_confidence": 0.58,
+    "min_rebalance_weight_delta": 0.01,
+    "adaptive_universe": true,
+    "adaptive_universe_target_size": 8,
+    "adaptive_universe_file": "./assets/bootstrap_universe_us_liquid_expanded.txt",
+    "notes": "Broader PM-context candidate for testing whether more external breadth increases high-quality signal supply.",
+    "source": "pm_context_catalog"
+  }
+]

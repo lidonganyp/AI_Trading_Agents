@@ -1,0 +1,85 @@
+# Expanded US high-liquidity / large-cap adaptive universe
+# Mega-cap technology / internet
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+AVGO
+AMD
+NFLX
+ORCL
+CRM
+ADBE
+NOW
+INTU
+PLTR
+UBER
+
+# Semiconductors / networking / infrastructure
+QCOM
+TXN
+AMAT
+MU
+LRCX
+KLAC
+ANET
+ADI
+MCHP
+NXPI
+
+# Financials / payments / brokers
+JPM
+BAC
+GS
+BLK
+V
+MA
+AXP
+C
+MS
+SCHW
+
+# Consumer / retail / discretionary
+COST
+WMT
+HD
+MCD
+DIS
+KO
+PEP
+SBUX
+LOW
+TGT
+NKE
+
+# Healthcare / pharma / medtech
+LLY
+UNH
+JNJ
+MRK
+ABBV
+ABT
+PFE
+ISRG
+TMO
+DHR
+
+# Energy / industrials / aerospace
+XOM
+CVX
+CAT
+GE
+HON
+DE
+ETN
+RTX
+LMT
+BA
+
+# Telecom / materials / utilities
+TMUS
+FCX
+NEM
+NEE
